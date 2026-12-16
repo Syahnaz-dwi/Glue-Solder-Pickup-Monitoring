@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --font-mono: Consolas, "Cascadia Mono", ui-monospace, monospace;
+  --color-morning: #f47230;
+  --color-night: #257de0;
+}
+
+/* Ukuran dasar huruf. Semua ukuran teks & jarak mengikuti nilai ini;
+   ubah ke 15px jika terasa terlalu kecil, atau 13px jika masih besar. */
+html {
+  font-size: 14px;
+}
+
+body {
+  background: #f1f5f9;
+  color: #0f172a;
+}
